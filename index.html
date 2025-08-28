@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curso de Importação</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: white;
+      background: url('https://i.postimg.cc/q7BnWjLW/importacoes-nas-multinacionais.webp') no-repeat center center fixed;
+      background-size: cover;
+      padding: 20px;
+    }
+
+    .container {
+      background-color: rgba(0, 0, 0, 0.65);
+      padding: 30px 20px;
+      border-radius: 12px;
+      width: 100%;
+      max-width: 500px;
+      text-align: center;
+      margin: 40px auto;
+    }
+
+    h2 {
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+
+    input {
+      width: 90%;
+      padding: 12px;
+      font-size: 16px;
+      border-radius: 8px;
+      border: none;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 12px 24px;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      background-color: #28a745;
+      color: white;
+      cursor: pointer;
+    }
+
+    .autor {
+      margin-top: 15px;
+      font-size: 15px;
+      font-weight: bold;
+      color: #ffc107;
+    }
+
+    .video-container {
+      display: none;
+      max-width: 800px;
+      margin: 40px auto;
+      background: #000;
+      border-radius: 10px;
+      padding: 20px;
+    }
+
+    .video-section {
+      margin-bottom: 40px;
+    }
+
+    iframe {
+      width: 100%;
+      height: 315px;
+      border: none;
+      margin-bottom: 15px;
+    }
+
+    .next-button {
+      display: block;
+      background: #ffc107;
+      color: #000;
+      text-align: center;
+      padding: 10px 15px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      width: fit-content;
+      margin: 0 auto 30px;
+    }
+
+    .whatsapp-top {
+      background-color: #25D366;
+      color: white;
+      font-size: 16px;
+      padding: 12px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      width: fit-content;
+      margin: 20px auto 0;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+
+    .whatsapp-top img {
+      width: 24px;
+      height: 24px;
+    }
+
+    h4 {
+      text-align: center;
+      margin: 10px 0;
+      font-size: 20px;
+    }
+
+    @media (max-width: 500px) {
+      h2 { font-size: 24px; }
+      p { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <a class="whatsapp-top" href="https://contate.me/258847473199" target="_blank" id="whatsapp">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+    Fale conosco no WhatsApp
+  </a>
+
+  <div class="container" id="container">
+    <h2>🔒 Acesso ao Curso de Importação</h2>
+    <p id="instrucao">Digite o código para ter acesso ao curso:</p>
+
+    <div id="login">
+      <input type="password" id="codigo" placeholder="Digite o código" />
+      <br />
+      <button onclick="verificarCodigo()">Entrar</button>
+      <div class="autor">Curso criado by Bernardo Madeira CEO.</div>
+    </div>
+  </div>
+
+  <div class="video-container" id="video">
+    <h3 style="text-align: center;">✅ Logado à plataforma</h3>
+
+    <div class="video-section" id="video1">
+      <h4>Introdução da Temu, Aula 1</h4>
+      <iframe src="https://drive.google.com/file/d/1-915VH5lSN1EQMRovJOPB2lSHk3LjMQH/preview" allowfullscreen></iframe>
+      <a class="next-button" href="#video2">Concluir aula e avançar</a>
+    </div>
+
+    <div class="video-section" id="video2">
+      <h4>Introdução da Shein, Aula 1</h4>
+      <iframe src="https://drive.google.com/file/d/1-HXmrlDYjKd9ryLDqpIqcc7qLP2WXzwQ/preview" allowfullscreen></iframe>
+      <a class="next-button" href="#video3">Concluir aula e avançar</a>
+    </div>
+
+    <div class="video-section" id="video3">
+      <h4>Introdução: Aula 1 do Alibaba</h4>
+      <iframe src="https://drive.google.com/file/d/12FHJ0AewOyMrvjKfryqRLetLmjk_Avi1/preview" allowfullscreen></iframe>
+      <a class="next-button" href="#video4">Concluir aula e avançar</a>
+    </div>
+
+    <div class="video-section" id="video4">
+      <h4>TEMU: Aula 2</h4>
+      <iframe src="https://drive.google.com/file/d/12HjHPcaBpbasUE3KRdxhP94mrLqywDxM/preview" allowfullscreen></iframe>
+      <a class="next-button" href="#video5">Concluir aula e avançar</a>
+    </div>
+
+    <div class="video-section" id="video5">
+      <h4>SHEIN: Aula 2</h4>
+      <iframe src="https://drive.google.com/file/d/12J990BClw_NnCp-w1y5I_MvDfwXGaMj1/preview" allowfullscreen></iframe>
+      <a class="next-button" href="#video6">Concluir aula e avançar</a>
+    </div>
+
+    <div class="video-section" id="video6">
+      <h4>ALIBABA: Aula 2</h4>
+      <iframe src="https://drive.google.com/file/d/12R8IrnKJc5L3A1_Y-C61l7mysCBPaz6j/preview" allowfullscreen></iframe>
+      <a class="next-button" href="#video7">Concluir aula e avançar</a>
+    </div>
+
+    <div class="video-section" id="video7">
+      <h4>SHEIN: Aula 3</h4>
+      <iframe src="https://drive.google.com/file/d/12wg_bUWEswl2dHAGlfeP6cignoGUQKaO/preview" allowfullscreen></iframe>
+      <a class="next-button" href="#video8">Concluir aula e avançar</a>
+    </div>
+
+    <div class="video-section" id="video8">
+      <h4>TEMU: Aula 3</h4>
+      <iframe src="https://drive.google.com/file/d/1397Uvt71qoYik9uJo371CtNnp02Kng2R/preview" allowfullscreen></iframe>
+      <a class="next-button" href="#video9">Concluir aula e avançar</a>
+    </div>
+
+    <div class="video-section" id="video9">
+      <h4>ALIBABA: Aula 3</h4>
+      <iframe src="https://drive.google.com/file/d/13OVfpEW8Pn2KovjAelMMXOcpcDl0nwSm/preview" allowfullscreen></iframe>
+      <a class="next-button" href="#video10">Concluir aula e avançar</a>
+    </div>
+
+    <div class="video-section" id="video10">
+      <h4>ALIEXPRESS: Aula 1</h4>
+      <iframe src="https://drive.google.com/file/d/14WSi4wTC30CRAD4g2nXNV72sPQn4PlcH/preview" allowfullscreen></iframe>
+      <a class="next-button" href="#video11">Concluir aula e avançar</a>
+    </div>
+
+    <div class="video-section" id="video11">
+      <h4>ALIEXPRESS: Aula 2</h4>
+      <iframe src="https://drive.google.com/file/d/14Y1dIg1YIQdikkCAMatDRC2ZveV2SHk6/preview" allowfullscreen></iframe>
+      <a class="next-button" href="#video12">Concluir aula e avançar</a>
+    </div>
+
+    <div class="video-section" id="video12">
+      <h4>ALIEXPRESS: Aula 3</h4>
+      <iframe src="https://drive.google.com/file/d/14KdE9xPgOq694z3PIu3XWsv4ajlGFZUA/preview" allowfullscreen></iframe>
+      <a class="next-button" href="#video1">Voltar ao topo</a>
+    </div>
+  </div>
+
+  <script>
+    function verificarCodigo() {
+      var codigo = document.getElementById("codigo").value;
+      if (codigo === "200300") {
+        document.getElementById("container").style.display = "none";
+        document.getElementById("whatsapp").style.display = "none";
+        document.getElementById("video").style.display = "block";
+        document.body.style.background = "#000";
+      } else {
+        alert("Código incorreto. Tente novamente.");
+      }
+    }
+  </script>
+</body>
+</html>
